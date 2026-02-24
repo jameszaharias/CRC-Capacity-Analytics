@@ -1,0 +1,350 @@
+Timestamp,Day,Occupancy,Occupancy_Pct,Temperature_F,Weather_Condition
+2026-02-06 13:32:00,Friday,Busy - 50%,50.0,57.6,Clear
+2026-02-06 13:48:00,Friday,Busy - 61%,61.0,57.6,Clear
+2026-02-06 14:03:00,Friday,Busy - 54%,54.0,57.6,Clear
+2026-02-06 14:18:00,Friday,Busy - 58%,58.0,57.6,Clear
+2026-02-06 14:33:00,Friday,Busy - 60%,60.0,59.3,Clear
+2026-02-06 14:48:00,Friday,Busy - 62%,62.0,59.3,Clear
+2026-02-06 15:03:00,Friday,Busy - 77%,77.0,59.3,Clear
+2026-02-06 15:18:00,Friday,Busy - 52%,52.0,59.3,Clear
+2026-02-06 15:33:00,Friday,Busy - 52%,52.0,59.5,Clear
+2026-02-06 15:48:00,Friday,Busy - 50%,50.0,59.5,Clear
+2026-02-06 16:03:00,Friday,Busy - 51%,51.0,59.5,Clear
+2026-02-06 16:18:00,Friday,Busy - 62%,62.0,59.5,Clear
+2026-02-06 16:33:00,Friday,Busy - 61%,61.0,58.1,Clear
+2026-02-06 16:48:00,Friday,Busy - 77%,77.0,58.1,Clear
+2026-02-06 17:04:00,Friday,Busy - 80%,80.0,58.1,Clear
+2026-02-06 17:19:00,Friday,Busy - 79%,79.0,58.1,Clear
+2026-02-06 17:34:00,Friday,Very Busy - 82%,82.0,55.6,Clear
+2026-02-06 17:49:00,Friday,Very Busy - 86%,86.0,55.6,Clear
+2026-02-06 18:04:00,Friday,Very Busy - 85%,85.0,55.6,Clear
+2026-02-06 18:19:00,Friday,Very Busy - 81%,81.0,55.6,Clear
+2026-02-06 18:34:00,Friday,Very Busy - 84%,84.0,54.8,Clear
+2026-02-06 18:49:00,Friday,Very Busy - 94%,94.0,54.8,Clear
+2026-02-06 19:04:00,Friday,Busy - 80%,80.0,54.8,Clear
+2026-02-06 19:19:00,Friday,Busy - 74%,74.0,54.8,Clear
+2026-02-06 19:34:00,Friday,Busy - 72%,72.0,54.1,Clear
+2026-02-06 19:49:00,Friday,Busy - 69%,69.0,54.1,Clear
+2026-02-06 20:04:00,Friday,Busy - 72%,72.0,54.1,Clear
+2026-02-06 20:20:00,Friday,Busy - 71%,71.0,54.1,Clear
+2026-02-06 20:35:00,Friday,Busy - 65%,65.0,53.4,Clear
+2026-02-06 20:50:00,Friday,Busy - 59%,59.0,53.4,Clear
+2026-02-07 10:39:00,Saturday,Busy - 68%,68.0,42.4,Clear
+2026-02-07 11:40:00,Saturday,Busy - 71%,71.0,44.3,Clear
+2026-02-07 12:33:00,Saturday,Busy - 60%,60.0,47.9,Clear
+2026-02-07 13:55:00,Saturday,Not Busy - 44%,44.0,49.0,Clear
+2026-02-07 15:37:00,Saturday,Busy - 62%,62.0,48.9,Cloudy
+2026-02-08 12:29:00,Sunday,Not Busy - 43%,43.0,46.0,Clear
+2026-02-08 15:22:00,Sunday,Busy - 53%,53.0,54.7,Cloudy
+2026-02-08 15:56:00,Sunday,Not Busy - 43%,43.0,55.8,Cloudy
+2026-02-08 16:12:00,Sunday,Busy - 51%,51.0,55.8,Cloudy
+2026-02-08 16:27:00,Sunday,Not Busy - 43%,43.0,55.8,Cloudy
+2026-02-08 16:42:00,Sunday,Busy - 46%,46.0,55.7,Cloudy
+2026-02-08 16:57:00,Sunday,Busy - 53%,53.0,55.7,Cloudy
+2026-02-08 17:12:00,Sunday,Busy - 50%,50.0,55.7,Cloudy
+2026-02-08 17:27:00,Sunday,Not Busy - 42%,42.0,55.7,Cloudy
+2026-02-08 17:42:00,Sunday,Not Busy - 45%,45.0,51.6,Cloudy
+2026-02-08 17:57:00,Sunday,Busy - 61%,61.0,51.6,Cloudy
+2026-02-08 18:12:00,Sunday,Not Busy - 41%,41.0,51.6,Cloudy
+2026-02-08 18:46:00,Sunday,Not Busy - 37%,37.0,48.4,Cloudy
+2026-02-08 19:58:00,Sunday,Not Busy - 23%,23.0,46.8,Cloudy
+2026-02-09 10:02:00,Monday,Not Busy - 44%,44.0,43.2,Clear
+2026-02-09 11:13:00,Monday,Busy - 56%,56.0,47.8,Clear
+2026-02-09 12:19:00,Monday,Busy - 53%,53.0,52.1,Clear
+2026-02-09 12:34:00,Monday,Busy - 59%,59.0,55.3,Clear
+2026-02-09 12:49:00,Monday,Busy - 56%,56.0,55.3,Clear
+2026-02-09 13:04:00,Monday,Busy - 58%,58.0,55.3,Clear
+2026-02-09 13:19:00,Monday,Busy - 62%,62.0,55.3,Clear
+2026-02-09 13:35:00,Monday,Busy - 59%,59.0,58.4,Clear
+2026-02-09 14:33:00,Monday,Very Busy - 83%,83.0,60.3,Clear
+2026-02-09 16:53:00,Monday,Busy - 78%,78.0,62.0,Clear
+2026-02-09 18:23:00,Monday,Very Busy - 81%,81.0,57.9,Clear
+2026-02-09 18:59:00,Monday,Very Busy - 86%,86.0,54.4,Clear
+2026-02-09 19:21:00,Monday,Very Busy - 93%,93.0,54.4,Clear
+2026-02-09 19:34:00,Monday,Very Busy - 96%,96.0,53.7,Clear
+2026-02-09 19:49:00,Monday,Very Busy - 91%,91.0,53.7,Clear
+2026-02-09 20:04:00,Monday,Very Busy - 96%,96.0,53.7,Clear
+2026-02-09 20:20:00,Monday,Busy - 80%,80.0,53.7,Clear
+2026-02-09 20:35:00,Monday,Very Busy - 83%,83.0,51.9,Clear
+2026-02-09 21:43:00,Monday,Busy - 77%,77.0,52.0,Clear
+2026-02-09 22:36:00,Monday,Busy - 46%,46.0,52.3,Clear
+2026-02-09 22:53:00,Monday,Busy - 53%,53.0,52.3,Clear
+2026-02-10 05:33:00,Tuesday,Not Busy - 6%,6.0,45.9,Clear
+2026-02-10 08:12:00,Tuesday,Busy - 50%,50.0,45.0,Cloudy
+2026-02-10 09:40:00,Tuesday,Busy - 58%,58.0,55.0,Cloudy
+2026-02-10 09:55:00,Tuesday,Busy - 51%,51.0,55.0,Cloudy
+2026-02-10 10:10:00,Tuesday,Busy - 56%,56.0,55.0,Cloudy
+2026-02-10 10:26:00,Tuesday,Busy - 56%,56.0,55.0,Cloudy
+2026-02-10 10:41:00,Tuesday,Busy - 64%,64.0,60.7,Cloudy
+2026-02-10 10:56:00,Tuesday,Busy - 64%,64.0,60.7,Cloudy
+2026-02-10 11:13:00,Tuesday,Busy - 76%,76.0,60.7,Cloudy
+2026-02-10 11:28:00,Tuesday,Busy - 66%,66.0,60.7,Cloudy
+2026-02-10 11:44:00,Tuesday,Busy - 56%,56.0,65.0,Cloudy
+2026-02-10 11:59:00,Tuesday,Busy - 62%,62.0,65.0,Cloudy
+2026-02-10 12:38:00,Tuesday,Busy - 57%,57.0,68.8,Cloudy
+2026-02-10 12:53:00,Tuesday,Busy - 59%,59.0,68.8,Cloudy
+2026-02-10 13:09:00,Tuesday,Busy - 53%,53.0,68.8,Cloudy
+2026-02-10 13:24:00,Tuesday,Busy - 50%,50.0,68.8,Cloudy
+2026-02-10 13:39:00,Tuesday,Busy - 50%,50.0,69.7,Cloudy
+2026-02-10 13:54:00,Tuesday,Not Busy - 45%,45.0,69.7,Cloudy
+2026-02-10 14:09:00,Tuesday,Busy - 58%,58.0,69.7,Cloudy
+2026-02-10 14:45:00,Tuesday,Busy - 77%,77.0,67.9,Cloudy
+2026-02-10 17:22:00,Tuesday,Busy - 71%,71.0,65.8,Cloudy
+2026-02-10 17:37:00,Tuesday,Busy - 72%,72.0,62.8,Cloudy
+2026-02-10 17:52:00,Tuesday,Busy - 74%,74.0,62.8,Cloudy
+2026-02-10 18:07:00,Tuesday,Busy - 76%,76.0,62.8,Cloudy
+2026-02-10 18:41:00,Tuesday,Very Busy - 86%,86.0,60.6,Cloudy
+2026-02-10 18:56:00,Tuesday,Busy - 78%,78.0,60.6,Cloudy
+2026-02-10 19:11:00,Tuesday,Busy - 79%,79.0,60.6,Cloudy
+2026-02-10 19:41:00,Tuesday,Busy - 80%,80.0,59.4,Cloudy
+2026-02-10 19:56:00,Tuesday,Busy - 73%,73.0,59.4,Cloudy
+2026-02-10 20:48:00,Tuesday,Busy - 72%,72.0,58.6,Cloudy
+2026-02-10 21:03:00,Tuesday,Busy - 72%,72.0,58.6,Cloudy
+2026-02-10 21:31:00,Tuesday,Busy - 60%,60.0,57.7,Cloudy
+2026-02-10 21:46:00,Tuesday,Busy - 54%,54.0,57.7,Cloudy
+2026-02-10 22:18:00,Tuesday,Busy - 49%,49.0,57.7,Cloudy
+2026-02-10 22:33:00,Tuesday,Busy - 65%,65.0,56.8,Cloudy
+2026-02-10 22:48:00,Tuesday,Busy - 49%,49.0,56.8,Cloudy
+2026-02-11 06:28:00,Wednesday,Not Busy - 18%,18.0,56.8,Rain
+2026-02-11 10:40:00,Wednesday,Busy - 47%,47.0,61.5,Rain
+2026-02-11 12:37:00,Wednesday,Busy - 55%,55.0,61.6,Rain
+2026-02-11 12:52:00,Wednesday,Not Busy - 41%,41.0,61.6,Rain
+2026-02-11 13:07:00,Wednesday,Busy - 46%,46.0,61.6,Rain
+2026-02-11 13:22:00,Wednesday,Busy - 49%,49.0,61.6,Rain
+2026-02-11 13:37:00,Wednesday,Busy - 51%,51.0,60.1,Rain
+2026-02-11 13:52:00,Wednesday,Busy - 49%,49.0,60.1,Rain
+2026-02-11 14:24:00,Wednesday,Busy - 57%,57.0,60.1,Rain
+2026-02-11 14:39:00,Wednesday,Busy - 52%,52.0,60.4,Cloudy
+2026-02-11 14:54:00,Wednesday,Busy - 49%,49.0,60.4,Cloudy
+2026-02-11 15:09:00,Wednesday,Busy - 49%,49.0,60.4,Cloudy
+2026-02-11 15:24:00,Wednesday,Busy - 52%,52.0,60.4,Cloudy
+2026-02-11 17:07:00,Wednesday,Very Busy - 81%,81.0,59.9,Cloudy
+2026-02-11 17:33:00,Wednesday,Busy - 66%,66.0,57.4,Clear
+2026-02-11 17:48:00,Wednesday,Busy - 60%,60.0,57.4,Clear
+2026-02-11 18:03:00,Wednesday,Busy - 61%,61.0,57.4,Clear
+2026-02-11 20:45:00,Wednesday,Busy - 57%,57.0,51.3,Cloudy
+2026-02-11 21:36:00,Wednesday,Busy - 51%,51.0,49.8,Clear
+2026-02-11 21:51:00,Wednesday,Busy - 48%,48.0,49.8,Clear
+2026-02-12 06:05:00,Thursday,Not Busy - 22%,22.0,39.2,Cloudy
+2026-02-12 09:27:00,Thursday,Not Busy - 43%,43.0,41.7,Clear
+2026-02-12 10:35:00,Thursday,Busy - 50%,50.0,50.6,Clear
+2026-02-12 10:50:00,Thursday,Busy - 61%,61.0,50.6,Clear
+2026-02-12 11:15:00,Thursday,Busy - 71%,71.0,50.6,Clear
+2026-02-12 11:30:00,Thursday,Busy - 70%,70.0,50.6,Clear
+2026-02-12 11:45:00,Thursday,Busy - 71%,71.0,54.3,Clear
+2026-02-12 12:20:00,Thursday,Busy - 52%,52.0,54.3,Clear
+2026-02-12 12:47:00,Thursday,Not Busy - 43%,43.0,57.4,Clear
+2026-02-12 13:05:00,Thursday,Busy - 54%,54.0,57.4,Clear
+2026-02-12 13:20:00,Thursday,Not Busy - 44%,44.0,57.4,Clear
+2026-02-12 13:35:00,Thursday,Busy - 48%,48.0,59.3,Clear
+2026-02-12 13:50:00,Thursday,Busy - 71%,71.0,59.3,Clear
+2026-02-12 14:05:00,Thursday,Busy - 59%,59.0,59.3,Clear
+2026-02-12 14:20:00,Thursday,Busy - 61%,61.0,59.3,Clear
+2026-02-12 14:35:00,Thursday,Busy - 80%,80.0,60.0,Clear
+2026-02-12 14:51:00,Thursday,Busy - 71%,71.0,60.0,Clear
+2026-02-12 15:06:00,Thursday,Busy - 73%,73.0,60.0,Clear
+2026-02-12 15:21:00,Thursday,Busy - 67%,67.0,60.0,Clear
+2026-02-12 15:36:00,Thursday,Busy - 69%,69.0,59.5,Clear
+2026-02-12 15:51:00,Thursday,Busy - 67%,67.0,59.5,Clear
+2026-02-12 16:06:00,Thursday,Busy - 63%,63.0,59.5,Clear
+2026-02-12 16:21:00,Thursday,Busy - 63%,63.0,59.5,Clear
+2026-02-12 16:36:00,Thursday,Busy - 58%,58.0,57.5,Clear
+2026-02-12 17:17:00,Thursday,Busy - 67%,67.0,57.5,Clear
+2026-02-12 17:35:00,Thursday,Busy - 71%,71.0,53.3,Clear
+2026-02-12 17:50:00,Thursday,Very Busy - 83%,83.0,53.3,Clear
+2026-02-12 18:06:00,Thursday,Very Busy - 86%,86.0,53.3,Clear
+2026-02-12 19:45:00,Thursday,Busy - 74%,74.0,48.3,Cloudy
+2026-02-13 10:11:00,Friday,,,45.8,Cloudy
+2026-02-13 12:29:00,Friday,Busy - 61%,61.0,53.0,Clear
+2026-02-13 12:44:00,Friday,Busy - 56%,56.0,55.5,Clear
+2026-02-13 13:10:00,Friday,Busy - 54%,54.0,55.5,Clear
+2026-02-13 13:25:00,Friday,Busy - 47%,47.0,55.5,Clear
+2026-02-13 13:41:00,Friday,Busy - 49%,49.0,57.0,Clear
+2026-02-13 13:56:00,Friday,Busy - 61%,61.0,57.0,Clear
+2026-02-13 14:11:00,Friday,Busy - 63%,63.0,57.0,Clear
+2026-02-13 14:26:00,Friday,Busy - 73%,73.0,57.0,Clear
+2026-02-13 15:07:00,Friday,Busy - 77%,77.0,57.8,Clear
+2026-02-13 20:51:00,Friday,,,46.2,Clear
+2026-02-14 12:48:00,Saturday,Busy - 48%,48.0,59.4,Cloudy
+2026-02-14 15:34:00,Saturday,Very Busy - 88%,88.0,57.7,Cloudy
+2026-02-15 20:46:00,Sunday,Busy - 46%,46.0,49.4,Cloudy
+2026-02-15 21:01:00,Sunday,Busy - 49%,49.0,49.4,Cloudy
+2026-02-15 21:16:00,Sunday,Busy - 48%,48.0,49.4,Cloudy
+2026-02-15 21:31:00,Sunday,Not Busy - 41%,41.0,50.3,Cloudy
+2026-02-15 21:46:00,Sunday,Not Busy - 30%,30.0,50.3,Cloudy
+2026-02-16 09:53:00,Monday,Busy - 62%,62.0,52.5,Clear
+2026-02-16 10:08:00,Monday,Busy - 58%,58.0,52.5,Clear
+2026-02-16 11:03:00,Monday,Busy - 79%,79.0,56.8,Clear
+2026-02-16 11:24:00,Monday,Busy - 69%,69.0,56.8,Clear
+2026-02-16 11:39:00,Monday,Busy - 62%,62.0,60.3,Clear
+2026-02-16 11:54:00,Monday,Busy - 63%,63.0,60.3,Clear
+2026-02-16 12:33:00,Monday,Busy - 63%,63.0,63.1,Clear
+2026-02-16 12:48:00,Monday,Busy - 53%,53.0,63.1,Clear
+2026-02-16 13:03:00,Monday,Busy - 60%,60.0,63.1,Clear
+2026-02-16 13:18:00,Monday,Busy - 67%,67.0,63.1,Clear
+2026-02-16 13:33:00,Monday,Busy - 66%,66.0,64.6,Clear
+2026-02-16 13:58:00,Monday,Busy - 63%,63.0,64.6,Clear
+2026-02-16 14:23:00,Monday,,,64.6,Clear
+2026-02-16 14:46:00,Monday,Busy - 78%,78.0,65.2,Clear
+2026-02-16 15:35:00,Monday,Busy - 78%,78.0,65.2,Clear
+2026-02-16 16:23:00,Monday,Very Busy - 83%,83.0,65.2,Clear
+2026-02-16 16:38:00,Monday,Very Busy - 86%,86.0,64.0,Clear
+2026-02-16 16:53:00,Monday,Busy - 59%,59.0,64.0,Clear
+2026-02-16 17:08:00,Monday,Busy - 72%,72.0,64.0,Clear
+2026-02-16 17:23:00,Monday,Busy - 78%,78.0,64.0,Clear
+2026-02-16 17:38:00,Monday,Very Busy - 93%,93.0,60.0,Clear
+2026-02-16 17:53:00,Monday,Very Busy - 87%,87.0,60.0,Clear
+2026-02-16 20:20:00,Monday,Busy - 70%,70.0,55.8,Clear
+2026-02-16 21:59:00,Monday,Very Busy - 82%,82.0,52.3,Clear
+2026-02-16 22:14:00,Monday,Very Busy - 84%,84.0,52.3,Clear
+2026-02-16 22:29:00,Monday,Busy - 69%,69.0,52.3,Clear
+2026-02-16 22:44:00,Monday,Busy - 72%,72.0,51.3,Clear
+2026-02-16 22:59:00,Monday,Busy - 70%,70.0,51.3,Clear
+2026-02-17 10:00:00,Tuesday,Busy - 71%,71.0,51.0,Clear
+2026-02-17 10:18:00,Tuesday,Busy - 64%,64.0,51.0,Clear
+2026-02-17 10:33:00,Tuesday,Busy - 72%,72.0,55.7,Clear
+2026-02-17 10:49:00,Tuesday,Busy - 69%,69.0,55.7,Clear
+2026-02-17 12:23:00,Tuesday,Not Busy - 42%,42.0,59.6,Clear
+2026-02-17 13:10:00,Tuesday,Very Busy - 89%,89.0,63.4,Cloudy
+2026-02-17 13:42:00,Tuesday,Busy - 66%,66.0,65.1,Cloudy
+2026-02-17 15:59:00,Tuesday,Very Busy - 85%,85.0,65.2,Cloudy
+2026-02-17 16:18:00,Tuesday,Very Busy - 84%,84.0,65.2,Cloudy
+2026-02-17 16:33:00,Tuesday,Very Busy - 81%,81.0,64.6,Cloudy
+2026-02-17 16:48:00,Tuesday,Very Busy - 82%,82.0,64.6,Cloudy
+2026-02-17 17:35:00,Tuesday,Very Busy - 96%,96.0,61.2,Cloudy
+2026-02-17 17:50:00,Tuesday,Very Busy - 95%,95.0,61.2,Cloudy
+2026-02-17 18:05:00,Tuesday,Very Busy - 93%,93.0,61.2,Cloudy
+2026-02-17 19:33:00,Tuesday,Very Busy - 94%,94.0,57.4,Cloudy
+2026-02-17 19:48:00,Tuesday,Very Busy - 81%,81.0,57.4,Cloudy
+2026-02-17 20:05:00,Tuesday,Very Busy - 88%,88.0,57.4,Cloudy
+2026-02-17 20:20:00,Tuesday,Very Busy - 82%,82.0,57.4,Cloudy
+2026-02-17 20:51:00,Tuesday,Busy - 74%,74.0,56.3,Cloudy
+2026-02-17 21:22:00,Tuesday,Busy - 75%,75.0,56.3,Cloudy
+2026-02-17 21:37:00,Tuesday,Busy - 71%,71.0,54.5,Cloudy
+2026-02-17 21:52:00,Tuesday,Busy - 76%,76.0,54.5,Cloudy
+2026-02-17 22:07:00,Tuesday,Busy - 69%,69.0,54.5,Cloudy
+2026-02-17 22:22:00,Tuesday,Busy - 69%,69.0,54.5,Cloudy
+2026-02-17 22:37:00,Tuesday,Busy - 55%,55.0,53.7,Cloudy
+2026-02-17 22:52:00,Tuesday,Busy - 51%,51.0,53.7,Cloudy
+2026-02-18 07:26:00,Wednesday,Not Busy - 38%,38.0,51.3,Cloudy
+2026-02-18 08:31:00,Wednesday,Busy - 57%,57.0,54.3,Cloudy
+2026-02-18 08:56:00,Wednesday,Busy - 61%,61.0,54.3,Cloudy
+2026-02-18 09:12:00,Wednesday,Busy - 67%,67.0,54.3,Cloudy
+2026-02-18 09:27:00,Wednesday,Busy - 68%,68.0,54.3,Cloudy
+2026-02-18 09:42:00,Wednesday,Busy - 70%,70.0,55.5,Cloudy
+2026-02-18 09:57:00,Wednesday,Busy - 67%,67.0,55.5,Cloudy
+2026-02-18 10:22:00,Wednesday,Busy - 67%,67.0,55.5,Cloudy
+2026-02-18 10:37:00,Wednesday,Busy - 62%,62.0,57.0,Cloudy
+2026-02-18 10:52:00,Wednesday,Busy - 56%,56.0,57.0,Cloudy
+2026-02-18 11:07:00,Wednesday,Busy - 62%,62.0,57.0,Cloudy
+2026-02-18 11:22:00,Wednesday,Busy - 65%,65.0,57.0,Cloudy
+2026-02-18 11:38:00,Wednesday,Busy - 72%,72.0,59.6,Cloudy
+2026-02-18 11:53:00,Wednesday,Busy - 67%,67.0,59.6,Cloudy
+2026-02-18 12:08:00,Wednesday,Very Busy - 81%,81.0,59.6,Cloudy
+2026-02-18 15:16:00,Wednesday,Busy - 79%,79.0,64.6,Cloudy
+2026-02-18 15:31:00,Wednesday,Very Busy - 83%,83.0,64.5,Cloudy
+2026-02-18 15:46:00,Wednesday,Busy - 78%,78.0,64.5,Cloudy
+2026-02-18 17:07:00,Wednesday,Busy - 77%,77.0,63.4,Rain
+2026-02-18 17:29:00,Wednesday,Very Busy - 98%,98.0,63.4,Rain
+2026-02-18 17:44:00,Wednesday,Very Busy - 91%,91.0,62.5,Cloudy
+2026-02-18 18:00:00,Wednesday,Busy - 77%,77.0,62.5,Cloudy
+2026-02-18 18:15:00,Wednesday,Very Busy - 83%,83.0,62.5,Cloudy
+2026-02-18 19:06:00,Wednesday,Very Busy - 85%,85.0,60.7,Cloudy
+2026-02-18 19:21:00,Wednesday,Very Busy - 83%,83.0,60.7,Cloudy
+2026-02-18 19:36:00,Wednesday,Very Busy - 88%,88.0,59.7,Cloudy
+2026-02-18 19:51:00,Wednesday,Very Busy - 89%,89.0,59.7,Cloudy
+2026-02-18 20:06:00,Wednesday,Busy - 79%,79.0,59.7,Cloudy
+2026-02-18 20:21:00,Wednesday,Very Busy - 97%,97.0,59.7,Cloudy
+2026-02-18 20:36:00,Wednesday,Very Busy - 95%,95.0,59.5,Cloudy
+2026-02-18 21:00:00,Wednesday,Very Busy - 84%,84.0,59.5,Cloudy
+2026-02-18 21:17:00,Wednesday,Very Busy - 82%,82.0,59.5,Cloudy
+2026-02-18 21:32:00,Wednesday,Very Busy - 85%,85.0,59.6,Cloudy
+2026-02-18 21:47:00,Wednesday,Very Busy - 81%,81.0,59.6,Cloudy
+2026-02-18 22:02:00,Wednesday,Busy - 78%,78.0,59.6,Cloudy
+2026-02-18 22:17:00,Wednesday,Busy - 62%,62.0,59.6,Cloudy
+2026-02-18 22:39:00,Wednesday,Busy - 54%,54.0,60.1,Rain
+2026-02-18 22:54:00,Wednesday,Busy - 54%,54.0,60.1,Rain
+2026-02-19 11:19:00,Thursday,Busy - 76%,76.0,69.4,Rain
+2026-02-19 11:34:00,Thursday,Busy - 73%,73.0,72.1,Rain
+2026-02-19 11:49:00,Thursday,Busy - 78%,78.0,72.1,Rain
+2026-02-19 12:06:00,Thursday,Busy - 63%,63.0,72.1,Rain
+2026-02-19 12:21:00,Thursday,Busy - 60%,60.0,72.1,Rain
+2026-02-19 12:36:00,Thursday,Busy - 54%,54.0,74.0,Cloudy
+2026-02-19 12:52:00,Thursday,Busy - 70%,70.0,74.0,Cloudy
+2026-02-19 13:07:00,Thursday,Busy - 64%,64.0,74.0,Cloudy
+2026-02-19 13:22:00,Thursday,Busy - 59%,59.0,74.0,Cloudy
+2026-02-19 13:37:00,Thursday,Busy - 61%,61.0,75.8,Cloudy
+2026-02-19 13:52:00,Thursday,Busy - 56%,56.0,75.8,Cloudy
+2026-02-19 14:07:00,Thursday,Busy - 64%,64.0,75.8,Cloudy
+2026-02-19 14:22:00,Thursday,Busy - 75%,75.0,75.8,Cloudy
+2026-02-19 14:52:00,Thursday,Very Busy - 85%,85.0,75.4,Cloudy
+2026-02-19 15:15:00,Thursday,Busy - 70%,70.0,75.4,Cloudy
+2026-02-19 15:30:00,Thursday,Busy - 56%,56.0,75.4,Cloudy
+2026-02-19 16:02:00,Thursday,Busy - 64%,64.0,76.0,Cloudy
+2026-02-19 16:17:00,Thursday,Busy - 66%,66.0,76.0,Cloudy
+2026-02-19 16:32:00,Thursday,Busy - 64%,64.0,73.6,Cloudy
+2026-02-19 16:47:00,Thursday,Busy - 74%,74.0,73.6,Cloudy
+2026-02-19 17:02:00,Thursday,Busy - 76%,76.0,73.6,Cloudy
+2026-02-19 17:17:00,Thursday,Very Busy - 83%,83.0,73.6,Cloudy
+2026-02-19 17:32:00,Thursday,Very Busy - 88%,88.0,71.0,Cloudy
+2026-02-19 17:47:00,Thursday,Very Busy - 86%,86.0,71.0,Cloudy
+2026-02-19 18:02:00,Thursday,Very Busy - 94%,94.0,71.0,Cloudy
+2026-02-19 18:17:00,Thursday,Very Busy - 96%,96.0,71.0,Cloudy
+2026-02-19 20:23:00,Thursday,Busy - 70%,70.0,67.7,Cloudy
+2026-02-19 21:18:00,Thursday,Busy - 70%,70.0,67.6,Cloudy
+2026-02-20 05:30:00,Friday,Not Busy - 5%,5.0,66.6,Rain
+2026-02-20 07:45:00,Friday,Busy - 46%,46.0,64.5,Rain
+2026-02-20 08:05:00,Friday,Not Busy - 31%,31.0,64.5,Rain
+2026-02-20 08:25:00,Friday,Busy - 53%,53.0,64.5,Rain
+2026-02-20 09:03:00,Friday,Busy - 55%,55.0,64.6,Rain
+2026-02-20 10:39:00,Friday,Busy - 52%,52.0,70.0,Cloudy
+2026-02-20 10:54:00,Friday,Busy - 76%,76.0,70.0,Cloudy
+2026-02-20 11:09:00,Friday,Busy - 69%,69.0,70.0,Cloudy
+2026-02-20 11:24:00,Friday,Busy - 71%,71.0,70.0,Cloudy
+2026-02-20 11:39:00,Friday,Busy - 62%,62.0,72.0,Cloudy
+2026-02-20 12:19:00,Friday,Busy - 47%,47.0,72.0,Cloudy
+2026-02-20 13:15:00,Friday,Busy - 61%,61.0,74.1,Cloudy
+2026-02-20 13:30:00,Friday,Busy - 67%,67.0,74.1,Cloudy
+2026-02-20 13:45:00,Friday,Busy - 64%,64.0,74.8,Cloudy
+2026-02-20 14:00:00,Friday,Busy - 65%,65.0,74.8,Cloudy
+2026-02-20 14:18:00,Friday,Busy - 63%,63.0,74.8,Cloudy
+2026-02-20 14:33:00,Friday,Busy - 66%,66.0,75.1,Clear
+2026-02-20 15:07:00,Friday,Busy - 69%,69.0,75.1,Clear
+2026-02-20 15:22:00,Friday,Busy - 51%,51.0,75.1,Clear
+2026-02-20 15:37:00,Friday,Busy - 55%,55.0,74.4,Cloudy
+2026-02-20 16:12:00,Friday,Very Busy - 82%,82.0,74.4,Cloudy
+2026-02-21 11:32:00,Saturday,Busy - 78%,78.0,57.2,Rain
+2026-02-21 15:42:00,Saturday,Busy - 66%,66.0,64.9,Cloudy
+2026-02-21 17:44:00,Saturday,Very Busy - 94%,94.0,63.0,Cloudy
+2026-02-22 12:10:00,Sunday,Not Busy - 37%,37.0,43.0,Clear
+2026-02-22 13:29:00,Sunday,Busy - 46%,46.0,45.9,Cloudy
+2026-02-22 13:44:00,Sunday,Not Busy - 39%,39.0,46.2,Clear
+2026-02-22 14:33:00,Sunday,Busy - 54%,54.0,46.5,Clear
+2026-02-22 15:11:00,Sunday,Busy - 48%,48.0,46.5,Clear
+2026-02-22 15:26:00,Sunday,Busy - 51%,51.0,46.5,Clear
+2026-02-22 15:41:00,Sunday,Not Busy - 45%,45.0,45.0,Clear
+2026-02-22 15:56:00,Sunday,Busy - 49%,49.0,45.0,Clear
+2026-02-22 16:11:00,Sunday,Busy - 51%,51.0,45.0,Clear
+2026-02-22 16:26:00,Sunday,Busy - 58%,58.0,45.0,Clear
+2026-02-22 16:41:00,Sunday,Busy - 59%,59.0,42.2,Cloudy
+2026-02-22 16:57:00,Sunday,Busy - 61%,61.0,42.2,Cloudy
+2026-02-22 17:21:00,Sunday,Busy - 69%,69.0,42.2,Cloudy
+2026-02-22 17:36:00,Sunday,Busy - 75%,75.0,38.5,Cloudy
+2026-02-22 17:51:00,Sunday,Very Busy - 88%,88.0,38.5,Cloudy
+2026-02-22 18:06:00,Sunday,Busy - 77%,77.0,38.5,Cloudy
+2026-02-22 18:21:00,Sunday,Busy - 67%,67.0,38.5,Cloudy
+2026-02-22 18:37:00,Sunday,Busy - 65%,65.0,38.8,Clear
+2026-02-22 18:52:00,Sunday,Busy - 62%,62.0,38.8,Clear
+2026-02-22 19:07:00,Sunday,Busy - 67%,67.0,38.8,Clear
+2026-02-23 09:35:00,Monday,Busy - 51%,51.0,28.4,Cloudy
+2026-02-23 12:39:00,Monday,Busy - 75%,75.0,35.2,Cloudy
+2026-02-23 12:54:00,Monday,Busy - 70%,70.0,35.2,Cloudy
+2026-02-23 13:09:00,Monday,Busy - 73%,73.0,35.2,Cloudy
+2026-02-23 13:24:00,Monday,Busy - 61%,61.0,35.2,Cloudy
+2026-02-23 13:39:00,Monday,Busy - 65%,65.0,36.4,Cloudy
+2026-02-23 14:33:00,Monday,Very Busy - 88%,88.0,36.0,Cloudy
+2026-02-23 16:24:00,Monday,Very Busy - 99%,99.0,36.0,Cloudy
+2026-02-23 17:34:00,Monday,Very Busy - 99%,99.0,33.0,Clear
+2026-02-23 19:22:00,Monday,Very Busy - 99%,99.0,31.0,Clear
+2026-02-23 19:37:00,Monday,Busy - 80%,80.0,29.4,Clear
+2026-02-23 19:43:00,Monday,Very Busy - 93%,93.0,29.4,Clear

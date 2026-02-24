@@ -1,0 +1,357 @@
+Timestamp,Day,Occupancy
+2026-02-06 13:32,Friday,Busy - 50%
+2026-02-06 13:48,Friday,Busy - 61%
+2026-02-06 14:03,Friday,Busy - 54%
+2026-02-06 14:18,Friday,Busy - 58%
+2026-02-06 14:33,Friday,Busy - 60%
+2026-02-06 14:48,Friday,Busy - 62%
+2026-02-06 15:03,Friday,Busy - 77%
+2026-02-06 15:18,Friday,Busy - 52%
+2026-02-06 15:33,Friday,Busy - 52%
+2026-02-06 15:48,Friday,Busy - 50%
+2026-02-06 16:03,Friday,Busy - 51%
+2026-02-06 16:18,Friday,Busy - 62%
+2026-02-06 16:33,Friday,Busy - 61%
+2026-02-06 16:48,Friday,Busy - 77%
+2026-02-06 17:04,Friday,Busy - 80%
+2026-02-06 17:19,Friday,Busy - 79%
+2026-02-06 17:34,Friday,Very Busy - 82%
+2026-02-06 17:49,Friday,Very Busy - 86%
+2026-02-06 18:04,Friday,Very Busy - 85%
+2026-02-06 18:19,Friday,Very Busy - 81%
+2026-02-06 18:34,Friday,Very Busy - 84%
+2026-02-06 18:49,Friday,Very Busy - 94%
+2026-02-06 19:04,Friday,Busy - 80%
+2026-02-06 19:19,Friday,Busy - 74%
+2026-02-06 19:34,Friday,Busy - 72%
+2026-02-06 19:49,Friday,Busy - 69%
+2026-02-06 20:04,Friday,Busy - 72%
+2026-02-06 20:20,Friday,Busy - 71%
+2026-02-06 20:35,Friday,Busy - 65%
+2026-02-06 20:50,Friday,Busy - 59%
+2026-02-07 10:39,Saturday,Busy - 68%
+2026-02-07 11:40,Saturday,Busy - 71%
+2026-02-07 12:33,Saturday,Busy - 60%
+2026-02-07 13:55,Saturday,Not Busy - 44%
+2026-02-07 15:37,Saturday,Busy - 62%
+2026-02-08 12:29,Sunday,Not Busy - 43%
+2026-02-08 15:22,Sunday,Busy - 53%
+2026-02-08 15:56,Sunday,Not Busy - 43%
+2026-02-08 16:12,Sunday,Busy - 51%
+2026-02-08 16:27,Sunday,Not Busy - 43%
+2026-02-08 16:42,Sunday,Busy - 46%
+2026-02-08 16:57,Sunday,Busy - 53%
+2026-02-08 17:12,Sunday,Busy - 50%
+2026-02-08 17:27,Sunday,Not Busy - 42%
+2026-02-08 17:42,Sunday,Not Busy - 45%
+2026-02-08 17:57,Sunday,Busy - 61%
+2026-02-08 18:12,Sunday,Not Busy - 41%
+2026-02-08 18:46,Sunday,Not Busy - 37%
+2026-02-08 19:58,Sunday,Not Busy - 23%
+2026-02-09 10:02,Monday,Not Busy - 44%
+2026-02-09 11:13,Monday,Busy - 56%
+2026-02-09 12:19,Monday,Busy - 53%
+2026-02-09 12:34,Monday,Busy - 59%
+2026-02-09 12:49,Monday,Busy - 56%
+2026-02-09 13:04,Monday,Busy - 58%
+2026-02-09 13:19,Monday,Busy - 62%
+2026-02-09 13:35,Monday,Busy - 59%
+2026-02-09 14:33,Monday,Very Busy - 83%
+2026-02-09 16:53,Monday,Busy - 78%
+2026-02-09 18:23,Monday,Very Busy - 81%
+2026-02-09 18:59,Monday,Very Busy - 86%
+2026-02-09 19:21,Monday,Very Busy - 93%
+2026-02-09 19:34,Monday,Very Busy - 96%
+2026-02-09 19:49,Monday,Very Busy - 91%
+2026-02-09 20:04,Monday,Very Busy - 96%
+2026-02-09 20:20,Monday,Busy - 80%
+2026-02-09 20:35,Monday,Very Busy - 83%
+2026-02-09 21:43,Monday,Busy - 77%
+2026-02-09 22:36,Monday,Busy - 46%
+2026-02-09 22:53,Monday,Busy - 53%
+2026-02-10 05:33,Tuesday,Not Busy - 6%
+2026-02-10 08:12,Tuesday,Busy - 50%
+2026-02-10 09:40,Tuesday,Busy - 58%
+2026-02-10 09:55,Tuesday,Busy - 51%
+2026-02-10 10:10,Tuesday,Busy - 56%
+2026-02-10 10:26,Tuesday,Busy - 56%
+2026-02-10 10:41,Tuesday,Busy - 64%
+2026-02-10 10:56,Tuesday,Busy - 64%
+2026-02-10 11:13,Tuesday,Busy - 76%
+2026-02-10 11:28,Tuesday,Busy - 66%
+2026-02-10 11:44,Tuesday,Busy - 56%
+2026-02-10 11:59,Tuesday,Busy - 62%
+2026-02-10 12:38,Tuesday,Busy - 57%
+2026-02-10 12:53,Tuesday,Busy - 59%
+2026-02-10 13:09,Tuesday,Busy - 53%
+2026-02-10 13:24,Tuesday,Busy - 50%
+2026-02-10 13:39,Tuesday,Busy - 50%
+2026-02-10 13:54,Tuesday,Not Busy - 45%
+2026-02-10 14:09,Tuesday,Busy - 58%
+2026-02-10 14:45,Tuesday,Busy - 77%
+2026-02-10 17:22,Tuesday,Busy - 71%
+2026-02-10 17:37,Tuesday,Busy - 72%
+2026-02-10 17:52,Tuesday,Busy - 74%
+2026-02-10 18:07,Tuesday,Busy - 76%
+2026-02-10 18:41,Tuesday,Very Busy - 86%
+2026-02-10 18:56,Tuesday,Busy - 78%
+2026-02-10 19:11,Tuesday,Busy - 79%
+2026-02-10 19:41,Tuesday,Busy - 80%
+2026-02-10 19:56,Tuesday,Busy - 73%
+2026-02-10 20:48,Tuesday,Busy - 72%
+2026-02-10 21:03,Tuesday,Busy - 72%
+2026-02-10 21:31,Tuesday,Busy - 60%
+2026-02-10 21:46,Tuesday,Busy - 54%
+2026-02-10 22:18,Tuesday,Busy - 49%
+2026-02-10 22:33,Tuesday,Busy - 65%
+2026-02-10 22:48,Tuesday,Busy - 49%
+2026-02-11 06:28,Wednesday,Not Busy - 18%
+2026-02-11 10:40,Wednesday,Busy - 47%
+2026-02-11 12:37,Wednesday,Busy - 55%
+2026-02-11 12:52,Wednesday,Not Busy - 41%
+2026-02-11 13:07,Wednesday,Busy - 46%
+2026-02-11 13:22,Wednesday,Busy - 49%
+2026-02-11 13:37,Wednesday,Busy - 51%
+2026-02-11 13:52,Wednesday,Busy - 49%
+2026-02-11 14:24,Wednesday,Busy - 57%
+2026-02-11 14:39,Wednesday,Busy - 52%
+2026-02-11 14:54,Wednesday,Busy - 49%
+2026-02-11 15:09,Wednesday,Busy - 49%
+2026-02-11 15:24,Wednesday,Busy - 52%
+2026-02-11 17:07,Wednesday,Very Busy - 81%
+2026-02-11 17:33,Wednesday,Busy - 66%
+2026-02-11 17:48,Wednesday,Busy - 60%
+2026-02-11 18:03,Wednesday,Busy - 61%
+2026-02-11 20:45,Wednesday,Busy - 57%
+2026-02-11 21:36,Wednesday,Busy - 51%
+2026-02-11 21:51,Wednesday,Busy - 48%
+2026-02-12 06:05,Thursday,Not Busy - 22%
+2026-02-12 09:27,Thursday,Not Busy - 43%
+2026-02-12 10:35,Thursday,Busy - 50%
+2026-02-12 10:50,Thursday,Busy - 61%
+2026-02-12 11:15,Thursday,Busy - 71%
+2026-02-12 11:30,Thursday,Busy - 70%
+2026-02-12 11:45,Thursday,Busy - 71%
+2026-02-12 12:20,Thursday,Busy - 52%
+2026-02-12 12:47,Thursday,Not Busy - 43%
+2026-02-12 13:05,Thursday,Busy - 54%
+2026-02-12 13:20,Thursday,Not Busy - 44%
+2026-02-12 13:35,Thursday,Busy - 48%
+2026-02-12 13:50,Thursday,Busy - 71%
+2026-02-12 14:05,Thursday,Busy - 59%
+2026-02-12 14:20,Thursday,Busy - 61%
+2026-02-12 14:35,Thursday,Busy - 80%
+2026-02-12 14:51,Thursday,Busy - 71%
+2026-02-12 15:06,Thursday,Busy - 73%
+2026-02-12 15:21,Thursday,Busy - 67%
+2026-02-12 15:36,Thursday,Busy - 69%
+2026-02-12 15:51,Thursday,Busy - 67%
+2026-02-12 16:06,Thursday,Busy - 63%
+2026-02-12 16:21,Thursday,Busy - 63%
+2026-02-12 16:36,Thursday,Busy - 58%
+2026-02-12 17:17,Thursday,Busy - 67%
+2026-02-12 17:35,Thursday,Busy - 71%
+2026-02-12 17:50,Thursday,Very Busy - 83%
+2026-02-12 18:06,Thursday,Very Busy - 86%
+2026-02-12 19:45,Thursday,Busy - 74%
+2026-02-13 10:11,Friday,
+2026-02-13 12:29,Friday,Busy - 61%
+2026-02-13 12:44,Friday,Busy - 56%
+2026-02-13 13:10,Friday,Busy - 54%
+2026-02-13 13:25,Friday,Busy - 47%
+2026-02-13 13:41,Friday,Busy - 49%
+2026-02-13 13:56,Friday,Busy - 61%
+2026-02-13 14:11,Friday,Busy - 63%
+2026-02-13 14:26,Friday,Busy - 73%
+2026-02-13 15:07,Friday,Busy - 77%
+2026-02-13 20:51,Friday,
+2026-02-14 12:48,Saturday,Busy - 48%
+2026-02-14 15:34,Saturday,Very Busy - 88%
+2026-02-15 20:46,Sunday,Busy - 46%
+2026-02-15 21:01,Sunday,Busy - 49%
+2026-02-15 21:16,Sunday,Busy - 48%
+2026-02-15 21:31,Sunday,Not Busy - 41%
+2026-02-15 21:46,Sunday,Not Busy - 30%
+2026-02-16 09:53,Monday,Busy - 62%
+2026-02-16 10:08,Monday,Busy - 58%
+2026-02-16 11:03,Monday,Busy - 79%
+2026-02-16 11:24,Monday,Busy - 69%
+2026-02-16 11:39,Monday,Busy - 62%
+2026-02-16 11:54,Monday,Busy - 63%
+2026-02-16 12:33,Monday,Busy - 63%
+2026-02-16 12:48,Monday,Busy - 53%
+2026-02-16 13:03,Monday,Busy - 60%
+2026-02-16 13:18,Monday,Busy - 67%
+2026-02-16 13:33,Monday,Busy - 66%
+2026-02-16 13:58,Monday,Busy - 63%
+2026-02-16 14:23,Monday,
+2026-02-16 14:46,Monday,Busy - 78%
+2026-02-16 15:35,Monday,Busy - 78%
+2026-02-16 16:23,Monday,Very Busy - 83%
+2026-02-16 16:38,Monday,Very Busy - 86%
+2026-02-16 16:53,Monday,Busy - 59%
+2026-02-16 17:08,Monday,Busy - 72%
+2026-02-16 17:23,Monday,Busy - 78%
+2026-02-16 17:38,Monday,Very Busy - 93%
+2026-02-16 17:53,Monday,Very Busy - 87%
+2026-02-16 20:20,Monday,Busy - 70%
+2026-02-16 21:59,Monday,Very Busy - 82%
+2026-02-16 22:14,Monday,Very Busy - 84%
+2026-02-16 22:29,Monday,Busy - 69%
+2026-02-16 22:44,Monday,Busy - 72%
+2026-02-16 22:59,Monday,Busy - 70%
+2026-02-17 10:00,Tuesday,Busy - 71%
+2026-02-17 10:18,Tuesday,Busy - 64%
+2026-02-17 10:33,Tuesday,Busy - 72%
+2026-02-17 10:49,Tuesday,Busy - 69%
+2026-02-17 12:23,Tuesday,Not Busy - 42%
+2026-02-17 13:10,Tuesday,Very Busy - 89%
+2026-02-17 13:42,Tuesday,Busy - 66%
+2026-02-17 15:59,Tuesday,Very Busy - 85%
+2026-02-17 16:18,Tuesday,Very Busy - 84%
+2026-02-17 16:33,Tuesday,Very Busy - 81%
+2026-02-17 16:48,Tuesday,Very Busy - 82%
+2026-02-17 17:35,Tuesday,Very Busy - 96%
+2026-02-17 17:50,Tuesday,Very Busy - 95%
+2026-02-17 18:05,Tuesday,Very Busy - 93%
+2026-02-17 19:33,Tuesday,Very Busy - 94%
+2026-02-17 19:48,Tuesday,Very Busy - 81%
+2026-02-17 20:05,Tuesday,Very Busy - 88%
+2026-02-17 20:20,Tuesday,Very Busy - 82%
+2026-02-17 20:51,Tuesday,Busy - 74%
+2026-02-17 21:22,Tuesday,Busy - 75%
+2026-02-17 21:37,Tuesday,Busy - 71%
+2026-02-17 21:52,Tuesday,Busy - 76%
+2026-02-17 22:07,Tuesday,Busy - 69%
+2026-02-17 22:22,Tuesday,Busy - 69%
+2026-02-17 22:37,Tuesday,Busy - 55%
+2026-02-17 22:52,Tuesday,Busy - 51%
+2026-02-18 07:26,Wednesday,Not Busy - 38%
+2026-02-18 08:31,Wednesday,Busy - 57%
+2026-02-18 08:56,Wednesday,Busy - 61%
+2026-02-18 09:12,Wednesday,Busy - 67%
+2026-02-18 09:27,Wednesday,Busy - 68%
+2026-02-18 09:42,Wednesday,Busy - 70%
+2026-02-18 09:57,Wednesday,Busy - 67%
+2026-02-18 10:22,Wednesday,Busy - 67%
+2026-02-18 10:37,Wednesday,Busy - 62%
+2026-02-18 10:52,Wednesday,Busy - 56%
+2026-02-18 11:07,Wednesday,Busy - 62%
+2026-02-18 11:22,Wednesday,Busy - 65%
+2026-02-18 11:38,Wednesday,Busy - 72%
+2026-02-18 11:53,Wednesday,Busy - 67%
+2026-02-18 12:08,Wednesday,Very Busy - 81%
+2026-02-18 15:16,Wednesday,Busy - 79%
+2026-02-18 15:31,Wednesday,Very Busy - 83%
+2026-02-18 15:46,Wednesday,Busy - 78%
+2026-02-18 17:07,Wednesday,Busy - 77%
+2026-02-18 17:29,Wednesday,Very Busy - 98%
+2026-02-18 17:44,Wednesday,Very Busy - 91%
+2026-02-18 18:00,Wednesday,Busy - 77%
+2026-02-18 18:15,Wednesday,Very Busy - 83%
+2026-02-18 19:06,Wednesday,Very Busy - 85%
+2026-02-18 19:21,Wednesday,Very Busy - 83%
+2026-02-18 19:36,Wednesday,Very Busy - 88%
+2026-02-18 19:51,Wednesday,Very Busy - 89%
+2026-02-18 20:06,Wednesday,Busy - 79%
+2026-02-18 20:21,Wednesday,Very Busy - 97%
+2026-02-18 20:36,Wednesday,Very Busy - 95%
+2026-02-18 21:00,Wednesday,Very Busy - 84%
+2026-02-18 21:17,Wednesday,Very Busy - 82%
+2026-02-18 21:32,Wednesday,Very Busy - 85%
+2026-02-18 21:47,Wednesday,Very Busy - 81%
+2026-02-18 22:02,Wednesday,Busy - 78%
+2026-02-18 22:17,Wednesday,Busy - 62%
+2026-02-18 22:39,Wednesday,Busy - 54%
+2026-02-18 22:54,Wednesday,Busy - 54%
+2026-02-19 11:19,Thursday,Busy - 76%
+2026-02-19 11:34,Thursday,Busy - 73%
+2026-02-19 11:49,Thursday,Busy - 78%
+2026-02-19 12:06,Thursday,Busy - 63%
+2026-02-19 12:21,Thursday,Busy - 60%
+2026-02-19 12:36,Thursday,Busy - 54%
+2026-02-19 12:52,Thursday,Busy - 70%
+2026-02-19 13:07,Thursday,Busy - 64%
+2026-02-19 13:22,Thursday,Busy - 59%
+2026-02-19 13:37,Thursday,Busy - 61%
+2026-02-19 13:52,Thursday,Busy - 56%
+2026-02-19 14:07,Thursday,Busy - 64%
+2026-02-19 14:22,Thursday,Busy - 75%
+2026-02-19 14:52,Thursday,Very Busy - 85%
+2026-02-19 15:15,Thursday,Busy - 70%
+2026-02-19 15:30,Thursday,Busy - 56%
+2026-02-19 16:02,Thursday,Busy - 64%
+2026-02-19 16:17,Thursday,Busy - 66%
+2026-02-19 16:32,Thursday,Busy - 64%
+2026-02-19 16:47,Thursday,Busy - 74%
+2026-02-19 17:02,Thursday,Busy - 76%
+2026-02-19 17:17,Thursday,Very Busy - 83%
+2026-02-19 17:32,Thursday,Very Busy - 88%
+2026-02-19 17:47,Thursday,Very Busy - 86%
+2026-02-19 18:02,Thursday,Very Busy - 94%
+2026-02-19 18:17,Thursday,Very Busy - 96%
+2026-02-19 20:23,Thursday,Busy - 70%
+2026-02-19 21:18,Thursday,Busy - 70%
+2026-02-20 05:30,Friday,Not Busy - 5%
+2026-02-20 07:45,Friday,Busy - 46%
+2026-02-20 08:05,Friday,Not Busy - 31%
+2026-02-20 08:25,Friday,Busy - 53%
+2026-02-20 09:03,Friday,Busy - 55%
+2026-02-20 10:39,Friday,Busy - 52%
+2026-02-20 10:54,Friday,Busy - 76%
+2026-02-20 11:09,Friday,Busy - 69%
+2026-02-20 11:24,Friday,Busy - 71%
+2026-02-20 11:39,Friday,Busy - 62%
+2026-02-20 12:19,Friday,Busy - 47%
+2026-02-20 13:15,Friday,Busy - 61%
+2026-02-20 13:30,Friday,Busy - 67%
+2026-02-20 13:45,Friday,Busy - 64%
+2026-02-20 14:00,Friday,Busy - 65%
+2026-02-20 14:18,Friday,Busy - 63%
+2026-02-20 14:33,Friday,Busy - 66%
+2026-02-20 15:07,Friday,Busy - 69%
+2026-02-20 15:22,Friday,Busy - 51%
+2026-02-20 15:37,Friday,Busy - 55%
+2026-02-20 16:12,Friday,Very Busy - 82%
+2026-02-21 11:32,Saturday,Busy - 78%
+2026-02-21 15:42,Saturday,Busy - 66%
+2026-02-21 17:44,Saturday,Very Busy - 94%
+2026-02-22 12:10,Sunday,Not Busy - 37%
+2026-02-22 13:29,Sunday,Busy - 46%
+2026-02-22 13:44,Sunday,Not Busy - 39%
+2026-02-22 14:33,Sunday,Busy - 54%
+2026-02-22 15:11,Sunday,Busy - 48%
+2026-02-22 15:26,Sunday,Busy - 51%
+2026-02-22 15:41,Sunday,Not Busy - 45%
+2026-02-22 15:56,Sunday,Busy - 49%
+2026-02-22 16:11,Sunday,Busy - 51%
+2026-02-22 16:26,Sunday,Busy - 58%
+2026-02-22 16:41,Sunday,Busy - 59%
+2026-02-22 16:57,Sunday,Busy - 61%
+2026-02-22 17:21,Sunday,Busy - 69%
+2026-02-22 17:36,Sunday,Busy - 75%
+2026-02-22 17:51,Sunday,Very Busy - 88%
+2026-02-22 18:06,Sunday,Busy - 77%
+2026-02-22 18:21,Sunday,Busy - 67%
+2026-02-22 18:37,Sunday,Busy - 65%
+2026-02-22 18:52,Sunday,Busy - 62%
+2026-02-22 19:07,Sunday,Busy - 67%
+2026-02-23 09:35,Monday,Busy - 51%
+2026-02-23 12:39,Monday,Busy - 75%
+2026-02-23 12:54,Monday,Busy - 70%
+2026-02-23 13:09,Monday,Busy - 73%
+2026-02-23 13:24,Monday,Busy - 61%
+2026-02-23 13:39,Monday,Busy - 65%
+2026-02-23 14:33,Monday,Very Busy - 88%
+2026-02-23 16:24,Monday,Very Busy - 99%
+2026-02-23 17:34,Monday,Very Busy - 99%
+2026-02-23 19:22,Monday,Very Busy - 99%
+2026-02-23 19:37,Monday,Busy - 80%
+2026-02-23 19:43,Monday,Very Busy - 93%
+2026-02-23 19:58,Monday,Very Busy - 95%
+2026-02-23 20:13,Monday,Very Busy - 90%
+2026-02-23 20:28,Monday,Very Busy - 83%
+2026-02-23 20:43,Monday,Very Busy - 89%
+2026-02-23 22:02,Monday,Busy - 73%
+2026-02-23 22:17,Monday,Busy - 58%
+2026-02-23 22:33,Monday,Busy - 62%
